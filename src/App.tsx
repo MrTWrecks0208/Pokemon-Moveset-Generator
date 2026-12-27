@@ -291,17 +291,12 @@ export default function App() {
         {activeSection === 'builder' && !selectedPokemon && !isLoading && !error && (
           <section className="bg-white border border-slate-200 rounded-xl overflow-hidden grid grid-cols-1 lg:grid-cols-12 items-stretch">
             <div className="lg:col-span-7 p-6 sm:p-8 lg:p-10 flex flex-col justify-center space-y-4">
-              <p className="text-xs font-medium text-slate-500">
-                Pokémon Champions · GO Battle League · Special Cups
-              </p>
-              <h1
-                className="font-display text-3xl sm:text-4xl lg:text-[42px] font-bold tracking-tight text-slate-900 leading-[1.12]"
-                style={{ textWrap: 'balance' }}
+              <h1 className="font-display text-3xl sm:text-4xl lg:text-[42px] font-bold tracking-tight text-slate-900 leading-[1.12]" style={{ textWrap: 'balance' }}
+              Pokemon Moveset Generator
               >
-                Competitive movesets, built for every format
               </h1>
               <p className="text-sm sm:text-base text-slate-600 max-w-xl leading-relaxed">
-                Switch between Pokémon Champions and GO Battle League—including Great, Ultra, Master, and rotating cups like Holiday Cup—to get optimal movesets, best teammates, key counters, and practical match strategy.
+               Find your Pokemon's best moveset and build your best team in Champions or GO Battle League!
               </p>
             </div>
             <div className="lg:col-span-5 relative min-h-[200px] lg:min-h-full bg-slate-100">

@@ -1,7 +1,7 @@
 import type { FormatDefinition, PokemonEntry, PokemonType } from '../types';
 
 export const ASSETS = {
-  heroArena: '/src/assets/images/arena_hero_banner_1798239357950.jpg',
+  heroArena: '/src/assets/images/Pokemon_Stadium_2.png',
   championsCard: '/src/assets/images/format_champions_card_1798239358535.jpg',
   gblCard: '/src/assets/images/format_gbl_card_1798239359841.jpg',
   dossierTexture: '/src/assets/images/dossier_header_texture_1798239359472.jpg',
