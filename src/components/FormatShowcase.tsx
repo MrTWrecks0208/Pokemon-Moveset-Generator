@@ -26,7 +26,7 @@ export function FormatShowcase({
           <div className="space-y-1.5">
             <div className="flex items-center gap-2 text-xs text-slate-500">
               <span>{game === 'champions' ? 'Pokémon Champions' : 'GO Battle League'}</span>
-              <span aria-hidden="true">·</span>
+              <span aria-hidden="false">·</span>
               <span className="font-mono tabular-nums">{activeFormat.capLabel}</span>
             </div>
             <h2 className="font-display text-2xl font-bold tracking-tight text-slate-900">

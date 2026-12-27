@@ -27,7 +27,7 @@ function loadJson<T>(key: string, fallback: T): T {
 
 export default function App() {
   const [activeSection, setActiveSection] = useState<'builder' | 'formats' | 'saved' | 'about'>('builder');
-  const [game, setGame] = useState<GameMode>('gbl');
+  const [game, setGame] = useState<GameMode>('champions');
   const [battleStyle, setBattleStyle] = useState<ChampionsBattleStyle>('doubles');
   const [gblLeague, setGblLeague] = useState<GblLeagueId>('holiday');
   const [gblVariant, setGblVariant] = useState<'Auto' | 'Normal' | 'Shadow'>('Auto');
@@ -291,9 +291,11 @@ export default function App() {
         {activeSection === 'builder' && !selectedPokemon && !isLoading && !error && (
           <section className="bg-white border border-slate-200 rounded-xl overflow-hidden grid grid-cols-1 lg:grid-cols-12 items-stretch">
             <div className="lg:col-span-7 p-6 sm:p-8 lg:p-10 flex flex-col justify-center space-y-4">
-              <h1 className="font-display text-3xl sm:text-4xl lg:text-[42px] font-bold tracking-tight text-slate-900 leading-[1.12]" style={{ textWrap: 'balance' }}
-              Pokemon Moveset Generator
+              <h1
+                className="font-display text-3xl sm:text-4xl lg:text-[42px] font-bold tracking-tight text-slate-900 leading-[1.12]"
+                style={{ textWrap: 'balance' }}
               >
+                Pokemon Moveset Generator
               </h1>
               <p className="text-sm sm:text-base text-slate-600 max-w-xl leading-relaxed">
                Find your Pokemon's best moveset and build your best team in Champions or GO Battle League!

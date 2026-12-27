@@ -490,7 +490,7 @@ app.post('/api/guide', async (req: Request, res: Response) => {
     const variant = typeof body.variant === 'string' ? body.variant.trim().slice(0, 30) : '';
 
     if (!game || !pokemon) {
-      res.status(400).json({ error: 'Please select both a game format and a Pokémon.' });
+      res.status(400).json({ error: 'Please select a game format and a Pokémon.' });
       return;
     }
 
@@ -502,7 +502,6 @@ app.post('/api/guide', async (req: Request, res: Response) => {
     const formatKey = game === 'champions' ? `champions-${battleStyle}` : (subFormat || 'great');
     const formatContext = FORMAT_CONTEXT[formatKey] ?? FORMAT_CONTEXT.great;
     const cacheKey = `${game}|${formatKey}|${variant.toLowerCase()}|${pokemon.toLowerCase()}`;
-
     const cached = guideCache.get(cacheKey);
     if (cached && cached.expiresAt > Date.now()) {
       res.json(cached.data);
@@ -522,7 +521,7 @@ app.post('/api/guide', async (req: Request, res: Response) => {
       game === 'gbl' && variant
         ? `Form focus: ${variant}.`
         : game === 'champions'
-        ? `Battle format: ${battleStyle === 'doubles' ? 'Doubles (VGC)' : 'Singles'}.`
+        ? `Battle format: ${battleStyle === 'doubles' ? 'Singles (3v3)' : 'Doubles (4v4)'}.`
         : '';
 
     const prompt = [
